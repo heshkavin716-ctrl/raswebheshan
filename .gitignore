@@ -1,0 +1,33 @@
+# JetBrains IDEs
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+
+# PHP
+vendor/
+composer.lock
+
+# Internal planning document, never commit
+MASTER_PLAN.md
+
+# Planning handover, never commit
+ras-handover/

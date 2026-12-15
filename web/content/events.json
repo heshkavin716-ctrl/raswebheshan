@@ -1,0 +1,512 @@
+{
+ "source": "Chapter Instagram captions, read 15 Dec 2026. Missing fields were not stated: leave them out, do not invent.",
+ "followers": 1250,
+ "events": [
+  {
+   "slug": "techtrek-4",
+   "name": "TechTrek IV",
+   "type": "Industry visits",
+   "status": "registration-open",
+   "registration_opened": "2026-11-13",
+   "dates": null,
+   "venue": null,
+   "audience": "RAS global members only",
+   "image": "gen-techtrek4.svg",
+   "image_is_generated": true
+  },
+  {
+   "slug": "vertex-26",
+   "name": "Vertex'26",
+   "type": "IoT and robotics day",
+   "date": "2026-12-05",
+   "time": "9 AM to 5 PM",
+   "venue": "Java Building (Java 1LA), IIT",
+   "summary": "A beginner-friendly IoT and robotics day themed around Doomsday. Teams of up to five worked through four ESP32 practicals, then played a networked Hangman finale.",
+   "results": null,
+   "partners": {
+    "Title": [
+     "Tronic.lk"
+    ],
+    "Associate brands": [
+     "Skytronic",
+     "Lankatronics",
+     "Tesla Robotics",
+     "3DSHOP.LK",
+     "PCB.LK",
+     "MAKERSPACE.LK"
+    ],
+    "Collaborative": [
+     "IoTStore.lk",
+     "KAITA",
+     "New Era Technologies",
+     "Cocoon"
+    ],
+    "Digital media": [
+     "NXL"
+    ],
+    "Food and refreshment": [
+     "Friend-Chips"
+    ],
+    "Gift": [
+     "Playdium"
+    ]
+   },
+   "image": "/img/e/vertex26_poster.jpg",
+   "registered": 117,
+   "participants": 97,
+   "max_team_size": 5,
+   "guest_speaker": "Namina Wijetunga, Dialog Axiata",
+   "sdgp_showcases": [
+    "Librioo",
+    "SoterCare",
+    "Remora"
+   ],
+   "figures_source": "Chapter PR article",
+   "practicals": [
+    "01 LED blinking",
+    "02 Buzzer",
+    "03 Push button",
+    "04 Web control: a website inside the ESP32",
+    "05 Grand finale: team node (Doomsday Hangman)"
+   ],
+   "finale": "Each team ESP32 joins the workshop Wi-Fi and talks to a Pico 2 W game controller over UDP (heartbeat every 2 s). Phones join the board's own Wi-Fi (up to 4) and tap letters. +10 per correct letter occurrence, +30 for the letter that completes the word, -5 for a wrong letter.",
+   "repo": "https://github.com/HDPHKavinda/VERTEX-26",
+   "images": {
+    "poster": "/img/e/vertex26_poster.jpg"
+   }
+  },
+  {
+   "slug": "micromaze-3",
+   "name": "MicroMaze 3.0",
+   "type": "Micromouse competition (speed race)",
+   "timeline": {
+    "Online induction": "2026-07-10",
+    "Workshop 1": "2026-07-17",
+    "Practice run": "2026-09-16",
+    "Qualifier (8 AM)": "2026-09-19",
+    "Finals": "2026-09-20"
+   },
+   "venue": "IIT GP Square",
+   "results": [
+    "Team Kaetha Karuwo (University of Moratuwa)",
+    "Team Robo-tikka (University of Kelaniya)",
+    "Team J'nova (University of Sri Jayewardenepura)"
+   ],
+   "image": "/img/e/micromaze3_poster.jpg",
+   "partners": {
+    "Gold": [
+     "Voigue",
+     "Buildr Labs"
+    ],
+    "Collaborative": [
+     "valsea"
+    ],
+    "Digital media": [
+     "Hackathons.lk",
+     "Hi!!"
+    ],
+    "Beverage": [
+     "Kotmale"
+    ],
+    "Printing media": [
+     "Lankadeepa",
+     "The Sunday Times"
+    ],
+    "Gift": [
+     "Pearl Bay",
+     "CodeWave",
+     "ada",
+     "Laser Tag Station"
+    ],
+    "Media": [
+     "Lumora Frames"
+    ]
+   },
+   "images": {
+    "gallery": [
+     "/img/e/micromaze3_gallery1.jpg",
+     "/img/e/micromaze3_gallery2.jpg",
+     "/img/e/micromaze3_gallery3.jpg"
+    ],
+    "poster": "/img/e/micromaze3_poster.jpg"
+   }
+  },
+  {
+   "slug": "robotnexus-3",
+   "name": "RobotNexus 3.0",
+   "type": "Workshop series",
+   "sessions": [
+    "2026-04-18 Workshop 1, IIT GP 5LA",
+    "2026-04-25 Workshop 2, IIT GP 5LA",
+    "2026-06-06 Phase 2 Workshop 01, Foundation of Goodness",
+    "2026-07-18 Workshop 3, Zoom"
+   ],
+   "summary": "Robotics UI design (Lovable), Arduino, sensors and IoT. Phase 2 taught robotics to children with limited resources.",
+   "image": "/img/e/robotnexus3_poster.jpg",
+   "partners": null,
+   "partners_note": "No sponsors named",
+   "images": {
+    "poster": "/img/e/robotnexus3_poster.jpg"
+   }
+  },
+  {
+   "slug": "techtrek-3",
+   "name": "TechTrek 3.0",
+   "type": "Industry visits",
+   "dates": "Late Jan to 29 Jun 2026",
+   "summary": "10 industry visits and workshops.",
+   "partners": [
+    "Atlas Labs",
+    "Virtusa",
+    "Dilexus",
+    "Creative Software",
+    "WSO2",
+    "Cambio",
+    "Infor",
+    "IFS",
+    "CodeGen"
+   ],
+   "image": "/img/e/techtrek3_poster.jpg",
+   "images": {
+    "gallery": [
+     "/img/e/techtrek3_gallery1.jpg",
+     "/img/e/techtrek3_gallery2.jpg",
+     "/img/e/techtrek3_gallery3.jpg"
+    ],
+    "poster": "/img/e/techtrek3_poster.jpg"
+   }
+  },
+  {
+   "slug": "vertex-25",
+   "name": "Vertex'25",
+   "type": "Robotics and IoT innovation showdown",
+   "date": "2025-12-13",
+   "time": "9 AM",
+   "venue": "IIT Auditorium",
+   "note": "Postponed from 29 Nov because of weather",
+   "results": [
+    "Champions: Team CircuitBuilders",
+    "Runners-up: Team NoNameTeam"
+   ],
+   "partners": {
+    "Title": [
+     "VXL Education"
+    ],
+    "Platinum": [
+     "Aussizz Group"
+    ],
+    "Gold": [
+     "Azend Technologies"
+    ],
+    "Silver": [
+     "Cicada"
+    ],
+    "Bronze": [
+     "Affinity Consulting",
+     "Future Coders Academy",
+     "Purple Software"
+    ],
+    "Collaborative": [
+     "Oklo"
+    ],
+    "Gift": [
+     "Pearl Bay"
+    ],
+    "Photography": [
+     "Beyond The Frame"
+    ],
+    "Videography": [
+     "Ever Fest"
+    ]
+   },
+   "image": "/img/e/vertex25_poster.jpg",
+   "images": {
+    "gallery": [
+     "/img/e/vertex25_gallery1.jpg",
+     "/img/e/vertex25_gallery2.jpg",
+     "/img/e/vertex25_gallery3.jpg"
+    ],
+    "poster": "/img/e/vertex25_poster.jpg"
+   }
+  },
+  {
+   "slug": "techtrek-2",
+   "name": "TechTrek II",
+   "type": "Industry visits",
+   "dates": "From 15 Jul 2025",
+   "partners": [
+    "Infor",
+    "Dilexus",
+    "Insighture",
+    "Nagarro",
+    "SLT-Mobitel",
+    "Browns",
+    "Cloud Solutions International",
+    "Epic Lanka",
+    "Rootcode",
+    "CodeGen",
+    "VSIS"
+   ],
+   "image": "techtrek2.jpg"
+  },
+  {
+   "slug": "micromaze-2",
+   "name": "MicroMaze 2.0",
+   "type": "Micromouse competition, 16x16 maze",
+   "date": "2025-08-24",
+   "venue": "Royal MAS Arena",
+   "participants": "80+ teams, 30+ universities, 350+ people",
+   "results": [
+    "Champions: Team DECKER (LKR 100,000, from the finale poster)",
+    "1st runner-up: Team Zeven",
+    "2nd runner-up: Team Kaetha Karuwo (Moratuwa)"
+   ],
+   "partners": {
+    "Title": [
+     "Anka Technology"
+    ],
+    "Platinum": [
+     "Street Burger"
+    ],
+    "Silver": [
+     "George Bernard",
+     "Innovative-e"
+    ],
+    "Technology": [
+     "N-Able"
+    ],
+    "Bronze": [
+     "TekGeeks"
+    ],
+    "Hardware": [
+     "Hexis Labs"
+    ],
+    "Leisure": [
+     "Pearl Bay"
+    ],
+    "Communications": [
+     "EventComm360"
+    ],
+    "Collaborative": [
+     "EI Therapy",
+     "Alpha Immigration & Education Consultants"
+    ],
+    "Beverage": [
+     "Sunquick"
+    ],
+    "Media": [
+     "The Sunday Times",
+     "Hi!!"
+    ],
+    "Digital media": [
+     "UniToday",
+     "HackSL",
+     "Hackathon.lk"
+    ],
+    "Photography": [
+     "Lumora Frames"
+    ]
+   },
+   "image": "/img/e/micromaze2_poster.jpg",
+   "images": {
+    "gallery": [
+     "/img/e/micromaze2_gallery1.jpg",
+     "/img/e/micromaze2_gallery2.jpg",
+     "/img/e/micromaze2_gallery3.jpg"
+    ],
+    "poster": "/img/e/micromaze2_poster.jpg"
+   }
+  },
+  {
+   "slug": "tracktion",
+   "name": "Tracktion",
+   "type": "Two-day line-follower workshop",
+   "dates": "26 to 27 Apr 2025",
+   "venue": "IIT GP Auditorium",
+   "partners": {
+    "Knowledge": [
+     "RoboticGen"
+    ],
+    "Collaborative": [
+     "CIAP"
+    ],
+    "Media": [
+     "Semantix Labs"
+    ],
+    "Beverage": [
+     "Sunquick"
+    ]
+   },
+   "image": "/img/e/tracktion_poster.jpg",
+   "images": {
+    "gallery": [
+     "/img/e/tracktion_gallery1.jpg",
+     "/img/e/tracktion_gallery2.jpg",
+     "/img/e/tracktion_gallery3.jpg"
+    ],
+    "poster": "/img/e/tracktion_poster.jpg"
+   }
+  },
+  {
+   "slug": "robotnexus-2",
+   "name": "RobotNexus 2",
+   "type": "Workshop series (micromouse build)",
+   "sessions": [
+    "2025-02-15 2LA, IIT Java Building",
+    "2025-02-23 IIT GP Auditorium",
+    "2025-02-25 Zoom",
+    "2025-03-02 IIT GP Auditorium"
+   ],
+   "partners": {
+    "Event": [
+     "IIT"
+    ],
+    "Silver": [
+     "Cubemak Labs"
+    ],
+    "Bronze": [
+     "ThinkTank Technologies",
+     "Softlogic"
+    ],
+    "Collaborative": [
+     "Eltherapy",
+     "CIAP",
+     "Supershop.lk"
+    ],
+    "Knowledge": [
+     "Sasnaka Sansada Foundation"
+    ],
+    "Hardware": [
+     "Gavesha",
+     "LionBit"
+    ],
+    "Photography": [
+     "Vivid Nexus"
+    ],
+    "Beverage": [
+     "Chello"
+    ],
+    "Videography": [
+     "Unread"
+    ]
+   },
+   "image": "robotnexus2.jpg"
+  },
+  {
+   "slug": "techtrek",
+   "name": "TechTrek",
+   "type": "Industry visits",
+   "dates": "3 Sep to 3 Dec 2024",
+   "participants": "350+ across 11 companies",
+   "partners": [
+    "Econsulate",
+    "NCINGA",
+    "Blue Chip Tech Asia",
+    "Zone24x7",
+    "Nagarro",
+    "Virtusa",
+    "Infor",
+    "Rootcode",
+    "Sysco LABS",
+    "CBL Group",
+    "WSO2"
+   ],
+   "image": "techtrek.jpg"
+  },
+  {
+   "slug": "micromaze",
+   "name": "MicroMaze",
+   "type": "Inter-university micromouse competition",
+   "dates": "24 to 25 Aug 2024",
+   "venue": "IIT GP Square Auditorium",
+   "results": [
+    "Champions: Team Robotic Gen",
+    "1st runner-up: Jerry 2D2",
+    "2nd runner-up: Raspi Cap"
+   ],
+   "prizes": "LKR 40,000 / 25,000 / 15,000",
+   "partners": {
+    "Title": [
+     "GAFE"
+    ],
+    "Knowledge": [
+     "Econsulate"
+    ],
+    "Photography": [
+     "Celestia Media"
+    ],
+    "Videography": [
+     "Noriza"
+    ],
+    "Beverage": [
+     "Elephant House"
+    ]
+   },
+   "image": "micromaze.jpg"
+  },
+  {
+   "slug": "robotnexus",
+   "name": "RobotNexus",
+   "type": "Workshop series, with University of Moratuwa RAS",
+   "dates": "29 Apr to 11 May 2024",
+   "partners": {
+    "Resource": [
+     "Gavesha Labs"
+    ],
+    "Knowledge": [
+     "Roboticgen"
+    ]
+   },
+   "image": "robotnexus1.jpg"
+  },
+  {
+   "slug": "introjam",
+   "name": "IntroJam",
+   "type": "Awareness session",
+   "date": "2023-11-18",
+   "venue": "Zoom",
+   "summary": "The chapter's first event after its launch in Sept 2023.",
+   "image": null
+  }
+ ],
+ "learn": {
+  "track": "VERTEX'26 IoT workshop",
+  "source": "github.com/HDPHKavinda/VERTEX-26",
+  "guides": [
+   {
+    "n": 1,
+    "title": "LED blinking",
+    "pin": "GPIO 23 via 220 ohm resistor",
+    "image": "vx-p01-wiring.png"
+   },
+   {
+    "n": 2,
+    "title": "Buzzer with tone()",
+    "pin": "GPIO 19"
+   },
+   {
+    "n": 3,
+    "title": "Push button input",
+    "pin": "GPIO 18, INPUT_PULLUP"
+   },
+   {
+    "n": 4,
+    "title": "A website inside your ESP32",
+    "image": "vx-p04-wiring.png"
+   },
+   {
+    "n": 5,
+    "title": "Grand finale: Doomsday Hangman"
+   }
+  ],
+  "kit_pin_map": {
+   "Red LED": 23,
+   "Blue LED": 22,
+   "Green LED": 21,
+   "Yellow LED": 4,
+   "Buzzer I/O": 19,
+   "Switch": 18
+  },
+  "kit_image": "vx-kit-wiring.png"
+ }
+}
