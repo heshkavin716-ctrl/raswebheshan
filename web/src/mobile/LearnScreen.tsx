@@ -30,7 +30,7 @@ export function LearnScreen() {
           <div style={{ height: "6px", borderRadius: "3px", background: "rgba(255,255,255,.2)", marginTop: "12px" }}>
             <div style={{ width: "60%", height: "6px", borderRadius: "3px", background: "#ff8fb8" }} />
           </div>
-          <Link href="/learn/esp32" className="btn" style={{ marginTop: "14px", minHeight: "46px", background: "#161616", color: "#f07aa8" }}>Continue</Link>
+          <Link href="/learn/esp32-web-control" className="btn" style={{ marginTop: "14px", minHeight: "46px", background: "#161616", color: "#f07aa8" }}>Continue</Link>
         </section>
         <section style={{ padding: "24px 20px 0" }}>
           <span className="l">{"VERTEX'26 IoT workshop"}</span>
@@ -46,7 +46,7 @@ export function LearnScreen() {
               </Link>
             </li>
             <li>
-              <Link href="/learn/esp32" className="row">
+              <Link href="/learn/esp32-buzzer" className="row">
                 <span style={{ width: "32px", height: "32px", borderRadius: "16px", background: "#BA024A", color: "#fff", display: "grid", placeItems: "center", fontWeight: "800", fontSize: "14px", flex: "none" }}>2</span>
                 <span style={{ flex: "1" }}>
                   <b style={{ fontSize: "15.5px" }}>Buzzer with tone()</b>
@@ -56,7 +56,7 @@ export function LearnScreen() {
               </Link>
             </li>
             <li>
-              <Link href="/learn/esp32" className="row">
+              <Link href="/learn/esp32-push-button" className="row">
                 <span style={{ width: "32px", height: "32px", borderRadius: "16px", border: "2px solid #BA024A", color: "#ff5c96", display: "grid", placeItems: "center", fontWeight: "800", fontSize: "14px", flex: "none", boxSizing: "border-box" }}>3</span>
                 <span style={{ flex: "1" }}>
                   <b style={{ fontSize: "15.5px" }}>Push button input</b>
@@ -66,7 +66,7 @@ export function LearnScreen() {
               </Link>
             </li>
             <li>
-              <Link href="/learn/esp32" className="row">
+              <Link href="/learn/esp32-web-control" className="row">
                 <span style={{ width: "32px", height: "32px", borderRadius: "16px", border: "2px solid #BA024A", color: "#ff5c96", display: "grid", placeItems: "center", fontWeight: "800", fontSize: "14px", flex: "none", boxSizing: "border-box" }}>4</span>
                 <span style={{ flex: "1" }}>
                   <b style={{ fontSize: "15.5px" }}>A website inside your ESP32</b>
@@ -76,7 +76,7 @@ export function LearnScreen() {
               </Link>
             </li>
             <li>
-              <Link href="/learn/esp32" className="row">
+              <Link href="/learn/esp32-grand-finale" className="row">
                 <span style={{ width: "32px", height: "32px", borderRadius: "16px", border: "2px solid #BA024A", color: "#ff5c96", display: "grid", placeItems: "center", fontWeight: "800", fontSize: "14px", flex: "none", boxSizing: "border-box" }}>5</span>
                 <span style={{ flex: "1" }}>
                   <b style={{ fontSize: "15.5px" }}>Grand finale: Doomsday Hangman</b>
@@ -102,7 +102,7 @@ export function LearnScreen() {
             <span className="l">New guides</span>
           </div>
           <div style={{ display: "flex", gap: "12px", overflowX: "auto", padding: "12px 20px 4px" }}>
-            <Link href="/learn/esp32" className="card" style={{ flex: "0 0 220px" }}>
+            <Link href="/events/vertex-26/kit" className="card" style={{ flex: "0 0 220px" }}>
               <img src="/img/m/vx-kit-wiring.png" alt="The VERTEX kit pin map wiring diagram" style={{ height: "124px", width: "100%", objectFit: "cover", display: "block", background: "#fff" }} />
               <div style={{ padding: "12px" }}>
                 <span className="pill" style={{ background: "#121012", color: "#f07aa8" }}>Kit</span>
@@ -110,7 +110,7 @@ export function LearnScreen() {
                 <span style={{ fontSize: "12.5px", color: "#a99ea5" }}>Every part and its ESP32 pin</span>
               </div>
             </Link>
-            <Link href="/learn/esp32" className="card" style={{ flex: "0 0 220px" }}>
+            <Link href="/learn/esp32-web-control" className="card" style={{ flex: "0 0 220px" }}>
               <img src="/img/m/vx-p04-wiring.png" alt="A website inside your ESP32 wiring diagram" style={{ height: "124px", width: "100%", objectFit: "cover", display: "block", background: "#fff" }} />
               <div style={{ padding: "12px" }}>
                 <span className="pill" style={{ background: "#121012", color: "#f07aa8" }}>Beginner</span>

@@ -3,8 +3,6 @@
 .scr *{box-sizing:border-box}
 .scr input,.scr textarea,.scr button{font-family:inherit}
 .scr :focus-visible{outline:3px solid #BA024A;outline-offset:2px}
-.scr .toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);background:#fff;color:#0F0F0F;font-size:13px;padding:9px 14px;border-radius:18px;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap;z-index:20}
-.scr .toast.show{opacity:1}
 @keyframes inF{from{transform:translateX(30%);opacity:0}to{transform:none;opacity:1}}
 @keyframes inB{from{transform:translateX(-22%);opacity:0}to{transform:none;opacity:1}}
 @keyframes inT{from{transform:translateY(10px);opacity:0}to{transform:none;opacity:1}}
@@ -115,3 +113,6 @@
 .scr .btn2{background:transparent!important;color:#fff!important;border-color:rgba(255,255,255,.45)!important}
 .scr input, .scr textarea, .scr select{background:#161616;color:#f2eef0}
 .scr ::placeholder{color:#8f848b}
+
+/* jumps to a month or a section scroll smoothly */
+@media(prefers-reduced-motion:no-preference){html:has(.scr){scroll-behavior:smooth}}

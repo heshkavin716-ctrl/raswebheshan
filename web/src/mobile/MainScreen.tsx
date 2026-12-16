@@ -31,25 +31,25 @@ export function MainScreen() {
               </span>
               <span style={{ display: "block", marginTop: "6px", fontSize: "11.5px", fontWeight: "600", color: "#fff", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>Results</span>
             </Link>
-            <Link href="/news/micromaze-3-winners" className="story" style={{ flex: "0 0 68px", textAlign: "center" }}>
+            <Link href="/news/techtrek-iv-registration" className="story" style={{ flex: "0 0 68px", textAlign: "center" }}>
               <span className="ring" style={{ display: "block", width: "68px", height: "68px", borderRadius: "34px", padding: "3px", background: "conic-gradient(#ff5c96,#BA024A,#540045,#ff5c96)", boxSizing: "border-box" }}>
                 <img src="/img/m/gen-techtrek4.svg" alt="" style={{ width: "100%", height: "100%", borderRadius: "50%", objectFit: "cover", display: "block", border: "2px solid #0F0F0F", boxSizing: "border-box" }} />
               </span>
               <span style={{ display: "block", marginTop: "6px", fontSize: "11.5px", fontWeight: "600", color: "#fff", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>TechTrek IV</span>
             </Link>
-            <Link href="/news/micromaze-3-winners" className="story" style={{ flex: "0 0 68px", textAlign: "center" }}>
+            <Link href="/news/vertex-26-partner-thanks" className="story" style={{ flex: "0 0 68px", textAlign: "center" }}>
               <span className="ring" style={{ display: "block", width: "68px", height: "68px", borderRadius: "34px", padding: "3px", background: "conic-gradient(#ff5c96,#BA024A,#540045,#ff5c96)", boxSizing: "border-box" }}>
                 <img src="/img/e/vertex26_poster.jpg" alt="" style={{ width: "100%", height: "100%", borderRadius: "50%", objectFit: "cover", display: "block", border: "2px solid #0F0F0F", boxSizing: "border-box" }} />
               </span>
               <span style={{ display: "block", marginTop: "6px", fontSize: "11.5px", fontWeight: "600", color: "#fff", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{"Vertex'26"}</span>
             </Link>
-            <Link href="/news/micromaze-3-winners" className="story" style={{ flex: "0 0 68px", textAlign: "center" }}>
+            <Link href="/events" className="story" style={{ flex: "0 0 68px", textAlign: "center" }}>
               <span className="ring" style={{ display: "block", width: "68px", height: "68px", borderRadius: "34px", padding: "3px", background: "rgba(255,255,255,.18)", boxSizing: "border-box" }}>
                 <img src="/img/m/techtrek2.jpg" alt="" style={{ width: "100%", height: "100%", borderRadius: "50%", objectFit: "cover", display: "block", border: "2px solid #0F0F0F", boxSizing: "border-box" }} />
               </span>
               <span style={{ display: "block", marginTop: "6px", fontSize: "11.5px", fontWeight: "600", color: "#a99ea5", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>Photos</span>
             </Link>
-            <Link href="/news/micromaze-3-winners" className="story" style={{ flex: "0 0 68px", textAlign: "center" }}>
+            <Link href="/about/team" className="story" style={{ flex: "0 0 68px", textAlign: "center" }}>
               <span className="ring" style={{ display: "block", width: "68px", height: "68px", borderRadius: "34px", padding: "3px", background: "rgba(255,255,255,.18)", boxSizing: "border-box" }}>
                 <img src="/img/m/tracktion.jpg" alt="" style={{ width: "100%", height: "100%", borderRadius: "50%", objectFit: "cover", display: "block", border: "2px solid #0F0F0F", boxSizing: "border-box" }} />
               </span>
@@ -87,9 +87,11 @@ export function MainScreen() {
                 <span style={{ display: "block", marginTop: "6px", fontSize: "12.5px", color: "#a99ea5" }}>Sep 2026</span>
               </div>
             </Link>
-            <Link href="/news/micromaze-3-winners" style={{ flex: "0 0 240px", borderRadius: "16px", overflow: "hidden", background: "#161616", border: "1px solid rgba(255,255,255,.08)" }}>
+            <Link href="/news/vertex-26-partner-thanks" style={{ flex: "0 0 240px", borderRadius: "16px", overflow: "hidden", background: "#161616", border: "1px solid rgba(255,255,255,.08)" }}>
               <div style={{ position: "relative" }}>
-                <img src="/img/e/vertex26_poster.jpg" alt="" style={{ width: "240px", height: "136px", objectFit: "cover", display: "block" }} />
+                <span className="fx" style={{ width: "240px", "--sd": "0s" } as React.CSSProperties}>
+  <img src="/img/e/vertex26_poster.jpg" alt="" style={{ width: "240px", height: "136px", objectFit: "cover", display: "block" }} />
+</span>
                 <span className="pill" style={{ position: "absolute", left: "10px", top: "10px", background: "rgba(15,15,15,.75)", color: "#fff" }}>Event</span>
               </div>
               <div style={{ padding: "12px 14px 14px" }}>
@@ -97,7 +99,7 @@ export function MainScreen() {
                 <span style={{ display: "block", marginTop: "6px", fontSize: "12.5px", color: "#a99ea5" }}>Dec 2026</span>
               </div>
             </Link>
-            <Link href="/news/micromaze-3-winners" style={{ flex: "0 0 240px", borderRadius: "16px", overflow: "hidden", background: "#161616", border: "1px solid rgba(255,255,255,.08)" }}>
+            <Link href="/news/techtrek-iv-registration" style={{ flex: "0 0 240px", borderRadius: "16px", overflow: "hidden", background: "#161616", border: "1px solid rgba(255,255,255,.08)" }}>
               <div style={{ position: "relative" }}>
                 <span className="fx" style={{ width: "240px", "--sd": "0s" } as React.CSSProperties}>
                   <img src="/img/m/gen-techtrek4.svg" alt="" style={{ width: "240px", height: "136px", objectFit: "cover", display: "block" }} />
@@ -134,16 +136,18 @@ export function MainScreen() {
           </div>
           <div style={{ display: "flex", gap: "12px", overflowX: "auto", padding: "12px 20px 6px" }}>
             <Link href="/events/vertex-26" className="evc" style={{ flex: "0 0 270px", position: "relative", borderRadius: "22px", overflow: "hidden", display: "block", height: "340px", background: "#161616" }}>
-              <img src="/img/e/vertex26_poster.jpg" alt="Vertex'26 poster" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+              <span className="fx" style={{ height: "100%", "--sd": "0s" } as React.CSSProperties}>
+  <img src="/img/e/vertex26_poster.jpg" alt="Vertex'26 poster" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+</span>
               <span style={{ position: "absolute", inset: "0", background: "linear-gradient(to top,rgba(10,10,10,.95) 0%,rgba(10,10,10,.2) 55%,transparent 100%)" }} />
               <span className="pill" style={{ position: "absolute", left: "14px", top: "14px", background: "#BA024A", color: "#fff" }}>Results coming soon</span>
               <span style={{ position: "absolute", left: "16px", right: "16px", bottom: "16px" }}>
                 <span style={{ fontSize: "12px", letterSpacing: ".12em", textTransform: "uppercase", fontWeight: "700", color: "#ff8fb8" }}>IoT and robotics</span>
-                <b className="d" style={{ display: "block", fontSize: "26px", color: "#fff", marginTop: "4px" }}>{"Vertex\\'26"}</b>
+                <b className="d" style={{ display: "block", fontSize: "26px", color: "#fff", marginTop: "4px" }}>{"Vertex'26"}</b>
                 <span style={{ display: "block", fontSize: "13px", color: "#cdc4c9", marginTop: "4px" }}>5 Dec 2026</span>
               </span>
             </Link>
-            <Link href="/events/vertex-26" className="evc glow" style={{ flex: "0 0 270px", position: "relative", borderRadius: "22px", overflow: "hidden", display: "block", height: "340px", background: "#161616" }}>
+            <Link href="/events/techtrek-4" className="evc glow" style={{ flex: "0 0 270px", position: "relative", borderRadius: "22px", overflow: "hidden", display: "block", height: "340px", background: "#161616" }}>
               <span className="fx" style={{ height: "100%", "--sd": "1.8s" } as React.CSSProperties}>
                 <img src="/img/m/gen-techtrek4.svg" alt="TechTrek IV poster" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
               </span>

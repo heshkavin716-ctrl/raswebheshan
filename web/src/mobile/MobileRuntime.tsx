@@ -3,7 +3,7 @@
 import { useEffect, useLayoutEffect, useRef } from 'react';
 
 /* Motion and small behaviours of the phone screens: reveal on scroll, count-up numbers,
-   event image tilt, micromouse maze, header shadow, chips and the "coming soon" toast. */
+   event image tilt, micromouse maze, header shadow, chips, tabs, copy and share buttons. */
 
 const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -241,7 +241,6 @@ function mouse(box: HTMLElement, RM: boolean): Mouse {
 
 export function MobileRuntime() {
   const anchor = useRef<HTMLDivElement>(null);
-  const toast = useRef<HTMLDivElement>(null);
 
   // before the first paint of a client-side navigation: slide the screen in and arm the reveal styles
   useLayoutEffect(() => {
@@ -261,7 +260,6 @@ export function MobileRuntime() {
     if (!scr) return;
     const RM = reduced();
     const cleanups: Array<() => void> = [];
-    let tt: ReturnType<typeof setTimeout> | undefined;
 
     // reveal on scroll
     const rio = new IntersectionObserver(
@@ -274,24 +272,44 @@ export function MobileRuntime() {
         }),
       { threshold: 0.08, rootMargin: '0px 0px -30px 0px' },
     );
+    // Count-up numbers. The real value is kept in data-final and written back when the count ends,
+    // when the page is hidden or left, and by a timer, so a number can never stay half-counted.
+    const counters: Array<{ el: HTMLElement; final: string; to: number; suf: string; done: boolean }> = [];
+    const finish = (c: (typeof counters)[number]) => {
+      c.done = true;
+      c.el.textContent = c.final;
+    };
+    const finishAll = () => counters.forEach(finish);
     const cio = new IntersectionObserver(
       (es) =>
         es.forEach((e) => {
           if (!e.isIntersecting) return;
           cio.unobserve(e.target);
-          const b = e.target as HTMLElement;
-          const to = +(b.dataset.to || 0);
-          const suf = b.dataset.suf || '';
+          const c = counters.find((x) => x.el === e.target);
+          if (!c || c.done) return;
           const t0 = performance.now();
           const f = (now: number) => {
-            const k = Math.min(1, (now - t0) / 1100);
-            b.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))) + suf;
-            if (k < 1) requestAnimationFrame(f);
+            if (c.done) return;
+            const k = Math.max(0, Math.min(1, (now - t0) / 1100));
+            if (k >= 1) return finish(c);
+            c.el.textContent = Math.round(c.to * (1 - Math.pow(1 - k, 3))) + c.suf;
+            requestAnimationFrame(f);
           };
-          f(t0);
+          requestAnimationFrame(f);
+          setTimeout(() => finish(c), 1400);
         }),
       { threshold: 0.5 },
     );
+    const onVisibility = () => {
+      if (document.visibilityState === 'hidden') finishAll();
+    };
+    document.addEventListener('visibilitychange', onVisibility);
+    addEventListener('pagehide', finishAll);
+    cleanups.push(() => {
+      finishAll();
+      document.removeEventListener('visibilitychange', onVisibility);
+      removeEventListener('pagehide', finishAll);
+    });
     const sticky = '[style*="sticky"]';
     const els = [...scr.querySelectorAll('main > section, main > div:not(' + sticky + '), main > h2, .card, .row')].filter(
       (x) => !x.closest('.hero') && !x.closest(sticky),
@@ -308,13 +326,15 @@ export function MobileRuntime() {
       (x as HTMLElement).style.setProperty('--d', Math.min(i++, 4) * 0.05 + 's');
       rio.observe(x);
     });
-    scr.querySelectorAll('b.d').forEach((b) => {
-      const m = /^(\d+)(\+?)$/.exec((b.textContent || '').trim());
+    scr.querySelectorAll<HTMLElement>('b.d').forEach((b) => {
+      const text = (b.dataset.final ?? b.textContent ?? '').trim();
+      const m = /^(\d+)(\+?)$/.exec(text);
       if (!m || RM) return;
       const n = +m[1];
       if (n < 5) return;
-      (b as HTMLElement).dataset.to = String(n);
-      (b as HTMLElement).dataset.suf = m[2];
+      b.dataset.final = text;
+      const c = { el: b, final: text, to: n, suf: m[2], done: false };
+      counters.push(c);
       b.textContent = '0' + m[2];
       cio.observe(b);
     });
@@ -404,6 +424,36 @@ export function MobileRuntime() {
       cleanups.push(() => clearInterval(id));
     }
 
+    // section tabs on event pages: highlight the section on screen
+    const tabs = [...scr.querySelectorAll<HTMLAnchorElement>('nav[aria-label="Event sections"] a[href^="#"]')];
+    if (tabs.length) {
+      const targets = tabs.map((a) => document.getElementById(a.getAttribute('href')!.slice(1)));
+      const mark = (i: number) =>
+        tabs.forEach((a, j) => {
+          a.style.borderBottom = j === i ? '3px solid #BA024A' : '';
+          a.style.fontWeight = j === i ? '700' : '';
+          a.style.color = j === i ? '' : '#bdb3b9';
+        });
+      let lockUntil = 0;
+      tabs.forEach((a, i) => {
+        a.addEventListener('click', () => {
+          lockUntil = Date.now() + 1500;
+          mark(i);
+        });
+      });
+      const spy = () => {
+        if (Date.now() < lockUntil) return;
+        let cur = 0;
+        targets.forEach((t, i) => {
+          if (t && t.getBoundingClientRect().top <= 120) cur = i;
+        });
+        if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) cur = tabs.length - 1;
+        mark(cur);
+      };
+      window.addEventListener('scroll', spy, { passive: true });
+      cleanups.push(() => window.removeEventListener('scroll', spy));
+    }
+
     // app bar shadow once the page is scrolled
     const ab = scr.querySelector('.ab');
     const onScroll = () => ab?.classList.toggle('sh', window.scrollY > 6);
@@ -411,24 +461,49 @@ export function MobileRuntime() {
     window.addEventListener('scroll', onScroll, { passive: true });
     cleanups.push(() => window.removeEventListener('scroll', onScroll));
 
-    // taps: slide direction for the next screen, chips, segmented control, "coming soon" links
+    // taps: slide direction for the next screen, chips, segmented control, dead #links
     const onClick = (e: MouseEvent) => {
       const t = e.target as Element;
       const a = t.closest('a');
       if (a && a.getAttribute('href') === '#') {
         e.preventDefault();
-        const el = toast.current;
-        if (el) {
-          el.classList.add('show');
-          clearTimeout(tt);
-          tt = setTimeout(() => el.classList.remove('show'), 1400);
-        }
         return;
       }
       if (a && a.getAttribute('href')?.startsWith('/')) {
         try {
           sessionStorage.setItem('ras-nav', a.closest('.tb') ? 'T' : /back/i.test(a.getAttribute('aria-label') || '') ? 'B' : 'F');
         } catch {}
+      }
+      // month strip: the tapped month becomes the active one (the page jumps to it through its #link)
+      const mo = t.closest('a[data-month]') as HTMLElement | null;
+      if (mo && mo.parentElement) {
+        mo.parentElement.querySelectorAll<HTMLElement>('a[data-month]').forEach((x) => {
+          x.style.background = '#121012';
+          x.style.color = '#bdb3b9';
+          x.querySelectorAll<HTMLElement>('i').forEach((d) => (d.style.background = '#ff5c96'));
+        });
+        mo.style.background = '#BA024A';
+        mo.style.color = '#fff';
+        mo.querySelectorAll<HTMLElement>('i').forEach((d) => (d.style.background = '#fff'));
+      }
+      // code blocks: the Copy button copies the code
+      const btn = t.closest('button') as HTMLButtonElement | null;
+      if (btn && (btn.textContent || '').trim() === 'Copy') {
+        const code = btn.parentElement?.nextElementSibling?.textContent;
+        if (code && navigator.clipboard) {
+          navigator.clipboard.writeText(code).then(() => {
+            btn.textContent = 'Copied';
+            setTimeout(() => (btn.textContent = 'Copy'), 1500);
+          });
+        }
+        return;
+      }
+      // share buttons
+      if (btn && (btn.getAttribute('aria-label') || '').startsWith('Share')) {
+        const data = { title: document.title, url: location.href };
+        if (navigator.share) navigator.share(data).catch(() => {});
+        else if (navigator.clipboard) navigator.clipboard.writeText(location.href);
+        return;
       }
       const c = t.closest('.chip');
       if (c && c.parentElement) {
@@ -455,16 +530,12 @@ export function MobileRuntime() {
     cleanups.push(() => scr.removeEventListener('click', onClick));
 
     return () => {
-      clearTimeout(tt);
       cleanups.forEach((f) => f());
     };
   }, []);
 
   return (
     <div ref={anchor} style={{ display: 'contents' }}>
-      <div ref={toast} className="toast" role="status" aria-live="polite">
-        Coming soon
-      </div>
     </div>
   );
 }

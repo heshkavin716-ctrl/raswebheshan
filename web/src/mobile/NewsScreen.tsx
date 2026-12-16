@@ -32,7 +32,7 @@ export function NewsScreen() {
           </Link>
         </section>
         <section style={{ padding: "18px 20px 0" }}>
-          <Link href="/news/micromaze-3-winners" style={{ display: "flex", gap: "12px", padding: "14px 0", borderTop: "1px solid rgba(255,255,255,.12)" }}>
+          <Link href="/news/vertex-26-partner-thanks" style={{ display: "flex", gap: "12px", padding: "14px 0", borderTop: "1px solid rgba(255,255,255,.12)" }}>
             <span style={{ flex: "1" }}>
               <span style={{ fontSize: "12px", fontWeight: "700", color: "#ff5c96" }}>Events</span>
               <b style={{ display: "block", fontSize: "16px", lineHeight: "1.3", marginTop: "4px" }}>{"Vertex'26: thank you to our partners"}</b>
@@ -40,7 +40,7 @@ export function NewsScreen() {
             </span>
             <img src="/img/e/vertex26_poster.jpg" alt="" style={{ width: "92px", height: "92px", objectFit: "cover", borderRadius: "12px", flex: "none" }} />
           </Link>
-          <Link href="/news/micromaze-3-winners" style={{ display: "flex", gap: "12px", padding: "14px 0", borderTop: "1px solid rgba(255,255,255,.12)" }}>
+          <Link href="/news/techtrek-iv-registration" style={{ display: "flex", gap: "12px", padding: "14px 0", borderTop: "1px solid rgba(255,255,255,.12)" }}>
             <span style={{ flex: "1" }}>
               <span style={{ fontSize: "12px", fontWeight: "700", color: "#ff5c96" }}>Announcements</span>
               <b style={{ display: "block", fontSize: "16px", lineHeight: "1.3", marginTop: "4px" }}>TechTrek IV registration is open for RAS members</b>
@@ -48,7 +48,7 @@ export function NewsScreen() {
             </span>
             <img src="/img/m/gen-techtrek4.svg" alt="" style={{ width: "92px", height: "92px", objectFit: "cover", borderRadius: "12px", flex: "none" }} />
           </Link>
-          <Link href="/news/micromaze-3-winners" style={{ display: "flex", gap: "12px", padding: "14px 0", borderTop: "1px solid rgba(255,255,255,.12)" }}>
+          <Link href="/news/robotnexus-3-foundation-of-goodness" style={{ display: "flex", gap: "12px", padding: "14px 0", borderTop: "1px solid rgba(255,255,255,.12)" }}>
             <span style={{ flex: "1" }}>
               <span style={{ fontSize: "12px", fontWeight: "700", color: "#ff5c96" }}>Outreach</span>
               <b style={{ display: "block", fontSize: "16px", lineHeight: "1.3", marginTop: "4px" }}>RobotNexus 3.0 takes robotics to Foundation of Goodness</b>
@@ -56,7 +56,7 @@ export function NewsScreen() {
             </span>
             <img src="/img/e/robotnexus3_poster.jpg" alt="" style={{ width: "92px", height: "92px", objectFit: "cover", borderRadius: "12px", flex: "none" }} />
           </Link>
-          <Link href="/news/micromaze-3-winners" style={{ display: "flex", gap: "12px", padding: "14px 0", borderTop: "1px solid rgba(255,255,255,.12)", borderBottom: "1px solid rgba(255,255,255,.12)" }}>
+          <Link href="/news/best-volunteers-2025-26" style={{ display: "flex", gap: "12px", padding: "14px 0", borderTop: "1px solid rgba(255,255,255,.12)", borderBottom: "1px solid rgba(255,255,255,.12)" }}>
             <span style={{ flex: "1" }}>
               <span style={{ fontSize: "12px", fontWeight: "700", color: "#ff5c96" }}>Members</span>
               <b style={{ display: "block", fontSize: "16px", lineHeight: "1.3", marginTop: "4px" }}>Best Volunteers of the Year 2025/26</b>

@@ -16,105 +16,105 @@ export function EventsScreen() {
       </header>
       <main style={{ flex: "1" }}>
         <div style={{ display: "flex", gap: "8px", overflowX: "auto", scrollSnapType: "x mandatory", padding: "14px 20px 4px" }}>
-          <a href="#" style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#BA024A", color: "#fff" }}>
+          <a href="#ev-vertex-26" data-month style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#BA024A", color: "#fff" }}>
             <div style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", opacity: ".85" }}>DEC</div>
             <div className="d" style={{ fontSize: "19px" }}>26</div>
             <div style={{ display: "flex", gap: "3px", justifyContent: "center", marginTop: "4px" }}>
               <i style={{ width: "5px", height: "5px", borderRadius: "3px", background: "#fff" }} />
             </div>
           </a>
-          <a href="#" style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
+          <a href="#ev-techtrek-4" data-month style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
             <div style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", opacity: ".85" }}>NOV</div>
             <div className="d" style={{ fontSize: "19px" }}>26</div>
             <div style={{ display: "flex", gap: "3px", justifyContent: "center", marginTop: "4px" }}>
               <i style={{ width: "5px", height: "5px", borderRadius: "3px", background: "#ff5c96" }} />
             </div>
           </a>
-          <a href="#" style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
+          <a href="#ev-micromaze-3" data-month style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
             <div style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", opacity: ".85" }}>SEP</div>
             <div className="d" style={{ fontSize: "19px" }}>26</div>
             <div style={{ display: "flex", gap: "3px", justifyContent: "center", marginTop: "4px" }}>
               <i style={{ width: "5px", height: "5px", borderRadius: "3px", background: "#ff5c96" }} />
             </div>
           </a>
-          <a href="#" style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
+          <a href="#ev-robotnexus-3" data-month style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
             <div style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", opacity: ".85" }}>JUN</div>
             <div className="d" style={{ fontSize: "19px" }}>26</div>
             <div style={{ display: "flex", gap: "3px", justifyContent: "center", marginTop: "4px" }}>
               <i style={{ width: "5px", height: "5px", borderRadius: "3px", background: "#ff5c96" }} />
             </div>
           </a>
-          <a href="#" style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
+          <a href="#ev-robotnexus-3" data-month style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
             <div style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", opacity: ".85" }}>APR</div>
             <div className="d" style={{ fontSize: "19px" }}>26</div>
             <div style={{ display: "flex", gap: "3px", justifyContent: "center", marginTop: "4px" }}>
               <i style={{ width: "5px", height: "5px", borderRadius: "3px", background: "#ff5c96" }} />
             </div>
           </a>
-          <a href="#" style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
+          <a href="#ev-techtrek-3" data-month style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
             <div style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", opacity: ".85" }}>JAN</div>
             <div className="d" style={{ fontSize: "19px" }}>26</div>
             <div style={{ display: "flex", gap: "3px", justifyContent: "center", marginTop: "4px" }}>
               <i style={{ width: "5px", height: "5px", borderRadius: "3px", background: "#ff5c96" }} />
             </div>
           </a>
-          <a href="#" style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
+          <a href="#ev-vertex-25" data-month style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
             <div style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", opacity: ".85" }}>DEC</div>
             <div className="d" style={{ fontSize: "19px" }}>25</div>
             <div style={{ display: "flex", gap: "3px", justifyContent: "center", marginTop: "4px" }}>
               <i style={{ width: "5px", height: "5px", borderRadius: "3px", background: "#ff5c96" }} />
             </div>
           </a>
-          <a href="#" style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
+          <a href="#ev-micromaze-2" data-month style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
             <div style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", opacity: ".85" }}>AUG</div>
             <div className="d" style={{ fontSize: "19px" }}>25</div>
             <div style={{ display: "flex", gap: "3px", justifyContent: "center", marginTop: "4px" }}>
               <i style={{ width: "5px", height: "5px", borderRadius: "3px", background: "#ff5c96" }} />
             </div>
           </a>
-          <a href="#" style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
+          <a href="#ev-techtrek-2" data-month style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
             <div style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", opacity: ".85" }}>JUL</div>
             <div className="d" style={{ fontSize: "19px" }}>25</div>
             <div style={{ display: "flex", gap: "3px", justifyContent: "center", marginTop: "4px" }}>
               <i style={{ width: "5px", height: "5px", borderRadius: "3px", background: "#ff5c96" }} />
             </div>
           </a>
-          <a href="#" style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
+          <a href="#ev-tracktion" data-month style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
             <div style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", opacity: ".85" }}>APR</div>
             <div className="d" style={{ fontSize: "19px" }}>25</div>
             <div style={{ display: "flex", gap: "3px", justifyContent: "center", marginTop: "4px" }}>
               <i style={{ width: "5px", height: "5px", borderRadius: "3px", background: "#ff5c96" }} />
             </div>
           </a>
-          <a href="#" style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
+          <a href="#ev-robotnexus-2" data-month style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
             <div style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", opacity: ".85" }}>FEB</div>
             <div className="d" style={{ fontSize: "19px" }}>25</div>
             <div style={{ display: "flex", gap: "3px", justifyContent: "center", marginTop: "4px" }}>
               <i style={{ width: "5px", height: "5px", borderRadius: "3px", background: "#ff5c96" }} />
             </div>
           </a>
-          <a href="#" style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
+          <a href="#ev-techtrek" data-month style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
             <div style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", opacity: ".85" }}>SEP</div>
             <div className="d" style={{ fontSize: "19px" }}>24</div>
             <div style={{ display: "flex", gap: "3px", justifyContent: "center", marginTop: "4px" }}>
               <i style={{ width: "5px", height: "5px", borderRadius: "3px", background: "#ff5c96" }} />
             </div>
           </a>
-          <a href="#" style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
+          <a href="#ev-micromaze" data-month style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
             <div style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", opacity: ".85" }}>AUG</div>
             <div className="d" style={{ fontSize: "19px" }}>24</div>
             <div style={{ display: "flex", gap: "3px", justifyContent: "center", marginTop: "4px" }}>
               <i style={{ width: "5px", height: "5px", borderRadius: "3px", background: "#ff5c96" }} />
             </div>
           </a>
-          <a href="#" style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
+          <a href="#ev-robotnexus" data-month style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
             <div style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", opacity: ".85" }}>APR</div>
             <div className="d" style={{ fontSize: "19px" }}>24</div>
             <div style={{ display: "flex", gap: "3px", justifyContent: "center", marginTop: "4px" }}>
               <i style={{ width: "5px", height: "5px", borderRadius: "3px", background: "#ff5c96" }} />
             </div>
           </a>
-          <a href="#" style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
+          <a href="#ev-introjam" data-month style={{ flex: "none", width: "58px", padding: "8px 0 9px", borderRadius: "12px", textAlign: "center", background: "#121012", color: "#bdb3b9" }}>
             <div style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", opacity: ".85" }}>NOV</div>
             <div className="d" style={{ fontSize: "19px" }}>23</div>
             <div style={{ display: "flex", gap: "3px", justifyContent: "center", marginTop: "4px" }}>
@@ -130,7 +130,7 @@ export function EventsScreen() {
           <span className="chip">Outreach</span>
         </div>
         <section style={{ padding: "12px 20px 0" }}>
-          <a href="#" className="card glow evc" style={{ display: "block", position: "relative" }}>
+          <Link href="/events/techtrek-4" id="ev-techtrek-4" className="card glow evc" style={{ display: "block", position: "relative", scrollMarginTop: "72px" }}>
             <span className="fx" style={{ "--sd": "0s" } as React.CSSProperties}>
               <img src="/img/m/gen-techtrek4.svg" alt="TechTrek IV poster" style={{ width: "100%", height: "420px", objectFit: "cover", display: "block" }} />
             </span>
@@ -156,12 +156,14 @@ export function EventsScreen() {
                 </div>
               </div>
             </div>
-          </a>
+          </Link>
         </section>
         <h2 className="d" style={{ fontSize: "21px", margin: "24px 20px 12px", color: "#ffffff" }}>Just held</h2>
         <section style={{ padding: "0 20px", display: "flex", flexDirection: "column", gap: "12px" }}>
-          <Link href="/events/vertex-26" className="card glow" style={{ display: "flex", gap: "12px", padding: "10px" }}>
-            <img src="/img/e/vertex26_poster.jpg" alt="Vertex'26 poster" style={{ width: "92px", height: "115px", objectFit: "cover", borderRadius: "10px", flex: "none" }} />
+          <Link href="/events/vertex-26" id="ev-vertex-26" className="card glow" style={{ display: "flex", gap: "12px", padding: "10px", scrollMarginTop: "72px" }}>
+            <span className="fx" style={{ width: "92px", borderRadius: "10px", "--sd": "0s" } as React.CSSProperties}>
+  <img src="/img/e/vertex26_poster.jpg" alt="Vertex'26 poster" style={{ width: "92px", height: "115px", objectFit: "cover", borderRadius: "10px", flex: "none" }} />
+</span>
             <div style={{ padding: "4px 0", minWidth: "0" }}>
               <div style={{ fontSize: "12.5px", fontWeight: "700", color: "#ff5c96" }}>5 Dec 2026 · IoT and robotics day</div>
               <b style={{ display: "block", fontSize: "16.5px", margin: "4px 0 2px" }}>{"Vertex'26"}</b>
@@ -177,7 +179,7 @@ export function EventsScreen() {
           <span style={{ fontSize: "13px", color: "#a99ea5" }}>Since Nov 2023</span>
         </div>
         <section style={{ padding: "0 20px", display: "grid", gridTemplateColumns: "repeat(2,minmax(0,1fr))", gap: "12px" }}>
-          <Link href="/events/vertex-26" className="card glow" style={{ display: "block" }}>
+          <Link href="/events/micromaze-3" id="ev-micromaze-3" className="card glow" style={{ display: "block", scrollMarginTop: "72px" }}>
             <span className="fx" style={{ "--sd": "1.8s" } as React.CSSProperties}>
               <img src="/img/e/micromaze3_poster.jpg" alt="MicroMaze 3.0 poster" style={{ width: "100%", height: "150px", objectFit: "cover", display: "block" }} />
             </span>
@@ -187,7 +189,7 @@ export function EventsScreen() {
               <span style={{ fontSize: "12.5px", color: "#a99ea5", lineHeight: "1.35", display: "block", marginTop: "2px" }}>Won by Team Kaetha Karuwo, University of Moratuwa</span>
             </div>
           </Link>
-          <Link href="/events/vertex-26" className="card glow" style={{ display: "block" }}>
+          <Link href="/events/robotnexus-3" id="ev-robotnexus-3" className="card glow" style={{ display: "block", scrollMarginTop: "72px" }}>
             <span className="fx" style={{ "--sd": "2.7s" } as React.CSSProperties}>
               <img src="/img/e/robotnexus3_poster.jpg" alt="RobotNexus 3.0 poster" style={{ width: "100%", height: "150px", objectFit: "cover", display: "block" }} />
             </span>
@@ -197,7 +199,7 @@ export function EventsScreen() {
               <span style={{ fontSize: "12.5px", color: "#a99ea5", lineHeight: "1.35", display: "block", marginTop: "2px" }}>Workshops on Arduino, sensors and IoT, plus a session at Foundation of Goodness</span>
             </div>
           </Link>
-          <Link href="/events/vertex-26" className="card glow" style={{ display: "block" }}>
+          <Link href="/events/techtrek-3" id="ev-techtrek-3" className="card glow" style={{ display: "block", scrollMarginTop: "72px" }}>
             <span className="fx" style={{ "--sd": "0s" } as React.CSSProperties}>
               <img src="/img/e/techtrek3_poster.jpg" alt="TechTrek 3.0 poster" style={{ width: "100%", height: "150px", objectFit: "cover", display: "block" }} />
             </span>
@@ -207,15 +209,17 @@ export function EventsScreen() {
               <span style={{ fontSize: "12.5px", color: "#a99ea5", lineHeight: "1.35", display: "block", marginTop: "2px" }}>10 industry visits and workshops</span>
             </div>
           </Link>
-          <Link href="/events/vertex-26" className="card" style={{ display: "block" }}>
-            <img src="/img/e/vertex25_poster.jpg" alt="Vertex'25 poster" style={{ width: "100%", height: "150px", objectFit: "cover", display: "block" }} />
+          <Link href="/events/vertex-25" id="ev-vertex-25" className="card" style={{ display: "block", scrollMarginTop: "72px" }}>
+            <span className="fx" style={{  "--sd": "2.7s" } as React.CSSProperties}>
+  <img src="/img/e/vertex25_poster.jpg" alt="Vertex'25 poster" style={{ width: "100%", height: "150px", objectFit: "cover", display: "block" }} />
+</span>
             <div style={{ padding: "10px 12px 12px" }}>
               <div style={{ fontSize: "12px", fontWeight: "700", color: "#ff5c96" }}>13 Dec 2025</div>
               <b style={{ display: "block", fontSize: "15px", marginTop: "3px" }}>{"Vertex'25"}</b>
               <span style={{ fontSize: "12.5px", color: "#a99ea5", lineHeight: "1.35", display: "block", marginTop: "2px" }}>Won by Team CircuitBuilders</span>
             </div>
           </Link>
-          <Link href="/events/vertex-26" className="card glow" style={{ display: "block" }}>
+          <Link href="/events/techtrek-2" id="ev-techtrek-2" className="card glow" style={{ display: "block", scrollMarginTop: "72px" }}>
             <span className="fx" style={{ "--sd": "1.8s" } as React.CSSProperties}>
               <img src="/img/m/techtrek2.jpg" alt="TechTrek II poster" style={{ width: "100%", height: "150px", objectFit: "cover", display: "block" }} />
             </span>
@@ -225,7 +229,7 @@ export function EventsScreen() {
               <span style={{ fontSize: "12.5px", color: "#a99ea5", lineHeight: "1.35", display: "block", marginTop: "2px" }}>Industry visits, from Infor to SLT-Mobitel</span>
             </div>
           </Link>
-          <Link href="/events/vertex-26" className="card glow" style={{ display: "block" }}>
+          <Link href="/events/micromaze-2" id="ev-micromaze-2" className="card glow" style={{ display: "block", scrollMarginTop: "72px" }}>
             <span className="fx" style={{ "--sd": "2.7s" } as React.CSSProperties}>
               <img src="/img/m/micromaze2.jpg" alt="MicroMaze 2.0 poster" style={{ width: "100%", height: "150px", objectFit: "cover", display: "block" }} />
             </span>
@@ -235,7 +239,7 @@ export function EventsScreen() {
               <span style={{ fontSize: "12.5px", color: "#a99ea5", lineHeight: "1.35", display: "block", marginTop: "2px" }}>Won by Team DECKER, from 80+ teams</span>
             </div>
           </Link>
-          <Link href="/events/vertex-26" className="card glow" style={{ display: "block" }}>
+          <Link href="/events/tracktion" id="ev-tracktion" className="card glow" style={{ display: "block", scrollMarginTop: "72px" }}>
             <span className="fx" style={{ "--sd": "0s" } as React.CSSProperties}>
               <img src="/img/m/tracktion.jpg" alt="Tracktion poster" style={{ width: "100%", height: "150px", objectFit: "cover", display: "block" }} />
             </span>
@@ -245,7 +249,7 @@ export function EventsScreen() {
               <span style={{ fontSize: "12.5px", color: "#a99ea5", lineHeight: "1.35", display: "block", marginTop: "2px" }}>Two days building line-following robots</span>
             </div>
           </Link>
-          <Link href="/events/vertex-26" className="card glow" style={{ display: "block" }}>
+          <Link href="/events/robotnexus-2" id="ev-robotnexus-2" className="card glow" style={{ display: "block", scrollMarginTop: "72px" }}>
             <span className="fx" style={{ "--sd": "0.9s" } as React.CSSProperties}>
               <img src="/img/m/robotnexus2.jpg" alt="RobotNexus 2 poster" style={{ width: "100%", height: "150px", objectFit: "cover", display: "block" }} />
             </span>
@@ -255,7 +259,7 @@ export function EventsScreen() {
               <span style={{ fontSize: "12.5px", color: "#a99ea5", lineHeight: "1.35", display: "block", marginTop: "2px" }}>Four workshops to build a micromouse</span>
             </div>
           </Link>
-          <Link href="/events/vertex-26" className="card glow" style={{ display: "block" }}>
+          <Link href="/events/techtrek" id="ev-techtrek" className="card glow" style={{ display: "block", scrollMarginTop: "72px" }}>
             <span className="fx" style={{ "--sd": "1.8s" } as React.CSSProperties}>
               <img src="/img/m/techtrek.jpg" alt="TechTrek poster" style={{ width: "100%", height: "150px", objectFit: "cover", display: "block" }} />
             </span>
@@ -265,7 +269,7 @@ export function EventsScreen() {
               <span style={{ fontSize: "12.5px", color: "#a99ea5", lineHeight: "1.35", display: "block", marginTop: "2px" }}>350+ members visited 11 companies</span>
             </div>
           </Link>
-          <Link href="/events/vertex-26" className="card glow" style={{ display: "block" }}>
+          <Link href="/events/micromaze" id="ev-micromaze" className="card glow" style={{ display: "block", scrollMarginTop: "72px" }}>
             <span className="fx" style={{ "--sd": "2.7s" } as React.CSSProperties}>
               <img src="/img/m/micromaze.jpg" alt="MicroMaze poster" style={{ width: "100%", height: "150px", objectFit: "cover", display: "block" }} />
             </span>
@@ -275,7 +279,7 @@ export function EventsScreen() {
               <span style={{ fontSize: "12.5px", color: "#a99ea5", lineHeight: "1.35", display: "block", marginTop: "2px" }}>Won by Team Robotic Gen</span>
             </div>
           </Link>
-          <Link href="/events/vertex-26" className="card glow" style={{ display: "block" }}>
+          <Link href="/events/robotnexus" id="ev-robotnexus" className="card glow" style={{ display: "block", scrollMarginTop: "72px" }}>
             <span className="fx" style={{ "--sd": "0s" } as React.CSSProperties}>
               <img src="/img/m/robotnexus1.jpg" alt="RobotNexus poster" style={{ width: "100%", height: "150px", objectFit: "cover", display: "block" }} />
             </span>
@@ -285,7 +289,7 @@ export function EventsScreen() {
               <span style={{ fontSize: "12.5px", color: "#a99ea5", lineHeight: "1.35", display: "block", marginTop: "2px" }}>Our first workshop series, with UoM RAS</span>
             </div>
           </Link>
-          <Link href="/events/vertex-26" className="card" style={{ display: "block" }}>
+          <Link href="/events/introjam" id="ev-introjam" className="card" style={{ display: "block", scrollMarginTop: "72px" }}>
             <div style={{ height: "150px", background: "linear-gradient(to top,#BA024A,#540045)", display: "grid", placeItems: "center" }}>
               <b className="d" style={{ fontSize: "24px", color: "#fff" }}>IntroJam</b>
             </div>

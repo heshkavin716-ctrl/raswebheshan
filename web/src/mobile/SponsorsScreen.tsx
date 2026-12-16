@@ -119,7 +119,7 @@ export function SponsorsScreen() {
               <span style={{ fontSize: "12.5px", fontWeight: "700", color: "#f07aa8", whiteSpace: "nowrap" }}>Slots: 2</span>
             </div>
           </div>
-          <a href="#" className="btn2" style={{ marginTop: "12px", minHeight: "46px" }}>Get the sponsor deck</a>
+          <a href="mailto:ieeeras@iit.ac.lk?subject=Sponsor%20deck%20request" className="btn2" style={{ marginTop: "12px", minHeight: "46px" }}>Get the sponsor deck</a>
         </section>
         <section style={{ padding: "24px 0 0" }}>
           <span className="l" style={{ padding: "0 20px" }}>Past partners</span>

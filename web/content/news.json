@@ -1,0 +1,47 @@
+{
+  "stories": [
+    {
+      "slug": "micromaze-3-winners",
+      "category": "Competitions",
+      "date": "Sep 2026",
+      "title": "MicroMaze 3.0: Team Kaetha Karuwo takes first place",
+      "summary": "University of Moratuwa won the speed-race final at IIT GP Square on 20 September. Robo-tikka from Kelaniya and J'nova from Sri Jayewardenepura came next.",
+      "event": "micromaze-3"
+    },
+    {
+      "slug": "vertex-26-partner-thanks",
+      "category": "Events",
+      "date": "Dec 2026",
+      "title": "Vertex'26: thank you to our partners",
+      "summary": "Thank you to Tronic.lk and every partner who made Vertex'26 possible. Results and photos are on the way.",
+      "image": "/img/e/vertex26_poster.jpg",
+      "event": "vertex-26"
+    },
+    {
+      "slug": "techtrek-iv-registration",
+      "category": "Announcements",
+      "date": "13 Nov 2026",
+      "title": "TechTrek IV registration is open for RAS members",
+      "summary": "Registration for TechTrek IV, the next series of industry visits, is open for RAS global members only. Dates and companies have not been announced yet.",
+      "image": "/img/m/gen-techtrek4.svg",
+      "event": "techtrek-4"
+    },
+    {
+      "slug": "robotnexus-3-foundation-of-goodness",
+      "category": "Outreach",
+      "date": "6 Jun 2026",
+      "title": "RobotNexus 3.0 takes robotics to Foundation of Goodness",
+      "summary": "Phase 2 of RobotNexus 3.0 taught robotics to children with limited resources, in a session at Foundation of Goodness on 6 June 2026.",
+      "image": "/img/e/robotnexus3_poster.jpg",
+      "event": "robotnexus-3"
+    },
+    {
+      "slug": "best-volunteers-2025-26",
+      "category": "Members",
+      "date": "7 Nov 2026",
+      "title": "Best Volunteers of the Year 2025/26",
+      "summary": "The chapter recognised its Best Volunteers of the Year for 2025/26 on 7 November 2026.",
+      "badge": "25/26"
+    }
+  ]
+}
