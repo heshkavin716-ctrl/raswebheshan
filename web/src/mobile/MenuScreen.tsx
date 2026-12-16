@@ -97,7 +97,7 @@ export function MenuScreen() {
           <div style={{ display: "flex", gap: "6px" }}>
             <span className="chip on" style={{ height: "32px", padding: "0 12px" }}>EN</span>
             <span className="chip" style={{ height: "32px", padding: "0 12px" }}>සිං</span>
-            <span className="chip" style={{ height: "32px", padding: "0 12px" }}>தமி</span>
+            <span className="chip" style={{ height: "32px", padding: "0 12px" }}>தமிழ்</span>
           </div>
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: "18px", paddingTop: "16px", borderTop: "1px solid rgba(255,255,255,.08)" }}>

@@ -7,7 +7,7 @@ export function EventScreen() {
       <main style={{ flex: "1" }}>
         <div style={{ position: "relative" }}>
           <span className="fx" style={{  "--sd": "0s" } as React.CSSProperties}>
-  <img src="/img/e/vertex26_poster.jpg" alt="Vertex'26 poster" style={{ width: "100%", height: "300px", objectFit: "cover", display: "block" }} />
+  <img src="/img/e/vertex26_poster.jpg" alt="Vertex'26 poster" style={{ width: "100%", height: "300px", objectFit: "cover", objectPosition: "50% 0%", display: "block" }} />
 </span>
           <div style={{ position: "absolute", left: "0", right: "0", top: "0", display: "flex", justifyContent: "space-between", padding: "10px 12px" }}>
             <Link href="/events" className="ib" aria-label="Back to events" style={{ background: "#161616" }}>
@@ -78,8 +78,8 @@ export function EventScreen() {
             </li>
             <li style={{ padding: "0 0 16px 18px", position: "relative" }}>
               <span style={{ position: "absolute", left: "-7px", top: "3px", width: "12px", height: "12px", borderRadius: "6px", background: "#161616", border: "2px solid #BA024A", boxSizing: "border-box" }} />
-              <b style={{ fontSize: "15px" }}>Four ESP32 practicals</b>
-              <div style={{ fontSize: "13.5px", color: "#a99ea5" }}>LED, buzzer, push button, then a website inside the ESP32</div>
+              <b style={{ fontSize: "15px" }}>Five ESP32 practicals</b>
+              <div style={{ fontSize: "13.5px", color: "#a99ea5" }}>LED, buzzer, push button, a website inside the ESP32, then the team finale</div>
             </li>
             <li style={{ padding: "0 0 4px 18px", position: "relative" }}>
               <span style={{ position: "absolute", left: "-7px", top: "3px", width: "12px", height: "12px", borderRadius: "6px", background: "#161616", border: "2px solid #BA024A", boxSizing: "border-box" }} />

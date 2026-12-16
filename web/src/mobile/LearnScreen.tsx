@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { TabBar } from './TabBar';
 import { MobileRuntime } from './MobileRuntime';
+import { ResumeCard } from './Progress';
 
 export function LearnScreen() {
   return (
@@ -23,15 +24,7 @@ export function LearnScreen() {
             <span className="chip">தமிழ்</span>
           </div>
         </section>
-        <section style={{ margin: "18px 20px 0", padding: "16px", borderRadius: "16px", background: "#540045", color: "#fff" }}>
-          <div style={{ fontSize: "11.5px", letterSpacing: ".14em", textTransform: "uppercase", fontWeight: "700", color: "#ffb3cf" }}>Pick up where you left off</div>
-          <b style={{ display: "block", fontSize: "18px", marginTop: "8px" }}>{"VERTEX'26 IoT workshop"}</b>
-          <div style={{ fontSize: "13px", color: "#e9d3df", marginTop: "4px" }}>Practical 4 of 5 · A website inside your ESP32</div>
-          <div style={{ height: "6px", borderRadius: "3px", background: "rgba(255,255,255,.2)", marginTop: "12px" }}>
-            <div style={{ width: "60%", height: "6px", borderRadius: "3px", background: "#ff8fb8" }} />
-          </div>
-          <Link href="/learn/esp32-web-control" className="btn" style={{ marginTop: "14px", minHeight: "46px", background: "#161616", color: "#f07aa8" }}>Continue</Link>
-        </section>
+        <ResumeCard />
         <section style={{ padding: "24px 20px 0" }}>
           <span className="l">{"VERTEX'26 IoT workshop"}</span>
           <ol style={{ listStyle: "none", margin: "12px 0 0", padding: "0" }}>

@@ -40,7 +40,7 @@ export function NewsArticle({ story: s }: { story: Story }) {
           </div>
           <figure style={{ margin: '18px 0 0' }}>
             {s.image ? (
-              <img src={s.image} alt={s.title} style={{ width: '100%', height: '250px', objectFit: 'cover', display: 'block' }} />
+              <img src={s.image} alt={s.title} style={{ width: '100%', height: '250px', objectFit: 'cover', objectPosition: '50% 15%', display: 'block' }} />
             ) : (
               <div style={{ height: '250px', background: 'linear-gradient(to top,#BA024A,#540045)', display: 'grid', placeItems: 'center', color: '#fff', fontWeight: 800, fontSize: '28px' }}>{s.badge}</div>
             )}

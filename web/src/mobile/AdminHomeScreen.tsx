@@ -1,9 +1,11 @@
 import Link from 'next/link';
+import { DemoBanner } from './DemoBanner';
 import { MobileRuntime } from './MobileRuntime';
 
 export function AdminHomeScreen() {
   return (
     <div className="scr" data-screen="AdminHome">
+      <DemoBanner />
       <header className="ab" style={{ background: "#0a0a0a", color: "#fff", border: "0" }}>
         <span style={{ width: "34px", height: "34px", borderRadius: "17px", background: "#BA024A", display: "grid", placeItems: "center", fontWeight: "700", fontSize: "13px", marginLeft: "6px", flex: "none" }}>[A]</span>
         <b style={{ flex: "1", fontSize: "16px", marginLeft: "8px" }}>RAS team</b>

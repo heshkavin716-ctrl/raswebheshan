@@ -1,9 +1,11 @@
 import Link from 'next/link';
+import { DemoBanner } from './DemoBanner';
 import { MobileRuntime } from './MobileRuntime';
 
 export function AdminWriteScreen() {
   return (
     <div className="scr" data-screen="AdminWrite">
+      <DemoBanner />
       <header className="ab">
         <Link href="/team-portal" className="ib" aria-label="Back">
           <svg className="ic" viewBox="0 0 24 24" aria-hidden="true">

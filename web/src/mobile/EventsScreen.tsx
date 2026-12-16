@@ -132,7 +132,7 @@ export function EventsScreen() {
         <section style={{ padding: "12px 20px 0" }}>
           <Link href="/events/techtrek-4" id="ev-techtrek-4" className="card glow evc" style={{ display: "block", position: "relative", scrollMarginTop: "72px" }}>
             <span className="fx" style={{ "--sd": "0s" } as React.CSSProperties}>
-              <img src="/img/m/gen-techtrek4.svg" alt="TechTrek IV poster" style={{ width: "100%", height: "420px", objectFit: "cover", display: "block" }} />
+              <img src="/img/m/gen-techtrek4-art.svg" alt="TechTrek IV poster" style={{ width: "100%", height: "420px", objectFit: "cover", display: "block" }} />
             </span>
             <div style={{ position: "absolute", left: "12px", top: "12px", display: "flex", gap: "6px" }}>
               <span className="pill" style={{ background: "#BA024A", color: "#fff" }}>Registration open</span>

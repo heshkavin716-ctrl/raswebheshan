@@ -149,7 +149,7 @@ export function MainScreen() {
             </Link>
             <Link href="/events/techtrek-4" className="evc glow" style={{ flex: "0 0 270px", position: "relative", borderRadius: "22px", overflow: "hidden", display: "block", height: "340px", background: "#161616" }}>
               <span className="fx" style={{ height: "100%", "--sd": "1.8s" } as React.CSSProperties}>
-                <img src="/img/m/gen-techtrek4.svg" alt="TechTrek IV poster" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+                <img src="/img/m/gen-techtrek4-art.svg" alt="TechTrek IV poster" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
               </span>
               <span style={{ position: "absolute", inset: "0", background: "linear-gradient(to top,rgba(10,10,10,.95) 0%,rgba(10,10,10,.2) 55%,transparent 100%)" }} />
               <span className="pill" style={{ position: "absolute", left: "14px", top: "14px", background: "#BA024A", color: "#fff" }}>Registration open</span>

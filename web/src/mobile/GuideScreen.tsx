@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { MobileRuntime } from './MobileRuntime';
+import { TrackPractical } from './Progress';
 import { practicals } from './practicals';
 
 const progress = ['35%', '51%', '68%', '84%', '100%'];
@@ -10,6 +11,7 @@ export function GuideScreen({ n = 1 }: { n?: number }) {
   const next = practicals[n];
   return (
     <div className="scr" data-screen="Guide">
+      <TrackPractical n={n} />
       <header className="ab" style={{ flexWrap: "wrap", height: "auto", paddingTop: "6px" }}>
         <Link href="/learn" className="ib" aria-label="Back to Academy">
           <svg className="ic" viewBox="0 0 24 24" aria-hidden="true">
@@ -20,7 +22,7 @@ export function GuideScreen({ n = 1 }: { n?: number }) {
         <div style={{ display: "flex", border: "1px solid rgba(255,255,255,.12)", borderRadius: "18px", fontSize: "13px", fontWeight: "600", overflow: "hidden" }}>
           <span style={{ padding: "8px 10px", background: "#540045", color: "#fff" }}>EN</span>
           <span style={{ padding: "8px 10px" }}>සිං</span>
-          <span style={{ padding: "8px 10px" }}>தமி</span>
+          <span style={{ padding: "8px 10px" }}>தமிழ்</span>
         </div>
         <div style={{ flexBasis: "100%", height: "3px", background: "#211c1f", margin: "6px -6px 0 -8px" }}>
           <div style={{ width: progress[n - 1], height: "3px", background: "#BA024A" }} />

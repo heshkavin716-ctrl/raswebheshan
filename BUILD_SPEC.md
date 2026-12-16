@@ -32,6 +32,20 @@ Found while writing this spec:
 | D15 | Do whole-year deals use up a tier slot on each event | Yes, for every event inside the deal's dates | M4 |
 | D16 | Post dates | Announcement 14 days before; reminder 24 hours before; sponsor thank-you 1 day after; recap within 48 hours | M4 |
 
+Hardcover round (16 December 2026). Built with these defaults; each is easy to change:
+
+| # | Decision | Default used |
+| --- | --- | --- |
+| H1 | Hardcover look on every page, or Home, login, register and admin only | Home, login, register and admin in the hardcover look; other pages stay as built, on the shared colour tokens |
+| H2 | Official partner and IEEE logo files | Dashed "Official logo here" boxes; upload in the admin when the files arrive |
+| H3 | Chapter email | ieeeras@iit.ac.lk, kept in one constant |
+| H4 | TechTrek IV dates and the CV company | "Soon" and "[Company name]"; the CV block stays off until a company is set |
+| H5 | Which home sponsors show | All eight named in the chapter's own event pages, each switchable in the admin |
+| H6 | Home news cards | Hand-written card copy on three stories (MicroMaze winners, Vertex'26 thanks, TechTrek IV registration), in the reference order |
+| H7 | Search icon in the hardcover header | Links to News until a search page exists |
+| H8 | Admin sign-in | Invite only: password, authenticator code, emailed code as backup, one-time backup codes. No magic link |
+| H9 | Database and secrets missing (preview builds) | Site shows built-in defaults; admin opens read-only with a notice |
+
 ## 1. Stack and ground rules
 
 | Layer | Choice |
@@ -369,3 +383,20 @@ Main flows to keep testing: student (search → guide → competition → join),
 | 8.2 | Confirm facts shown on Home (founding year, event count, participant numbers, award) and partner names and logos | Each confirmed by Heshan |
 | 8.3 | **Upgrade to Vercel Pro**, point the domain, remove `noindex` | Production loads on the `.lk` domain |
 | 8.4 | Turn on redirects; Search Console, Bing, change of address; monitoring | Old links land correctly; sitemaps accepted |
+
+## 10. Hardcover round: ordered, testable steps
+
+Order matters. Each step is done when its test passes.
+
+| Step | Build | Done when |
+| --- | --- | --- |
+| H.1 | Tokens and fonts: cloth, spine, foil, page and rule colours as CSS variables on one wrapper; DM Serif Display, Instrument Serif, Space Mono, Caladea and Inter loaded once | Variables resolve in the browser; no font request fails; other pages are unchanged |
+| H.2 | Home, all 12 sections and motion: cover, story bubbles, ribbon, news first and fixed, next up, latest events, contents, shelf, event names band, stats, partners, back cover, footer | At 1280 px and 390 px each section height matches the reference page; reveals, count-up, countdown and shelf motion work; with reduced motion everything shows its end state at once; no console errors |
+| H.3 | Admin Home page settings: featured event (automatic or chosen), story bubbles (order, on or off, picture), sections (order, on or off, news fixed), home sponsors (order, on or off, logo upload). Draft saves by itself; Publish updates the live Home | A change is invisible on Home until Publish; after Publish Home shows it within the revalidate window; Preview shows the draft; only roles with home rights can save |
+| H.4 | Forms: per event built-in or Google Form switch; questions reorder and required toggles; opens and closes dates; CV company and delete-on date; Google link check (https and docs.google.com/forms or forms.gle only) | Switching to Google shows the Google card with an Open the form button that opens a new tab; built-in shows the three-step form; a bad link is refused |
+| H.5 | Register page: event on the cover, three steps (two for Join), review and edit, honeypot, rate limit, consent, optional CV only when a company is set and the person agrees | A valid entry is saved and counted; bad entries show errors on the right step; CV goes to private storage only |
+| H.6 | Team login A: invite link, password rules, authenticator set-up with QR and backup codes, sign-in with code, backup code or emailed code, rate limits, sign out | A wrong password and an unknown email give the same message; a backup code works once; the portal is closed to signed-out visitors when sign-in is configured |
+| H.7 | Daily job: delete CVs on their set date, then send queued mail within the 80 a day cap | Needs CRON_SECRET; without the right header it answers 401 |
+| H.8 | Guards: no prices in committed files; no secrets committed; logos untouched | The price guard test passes; a scan of the diff finds no keys |
+
+What the owner must supply before the real site works: the database address and a signing secret in the host settings, the first admin invite, an email key, the official partner and IEEE logo files, TechTrek IV dates and the CV company.

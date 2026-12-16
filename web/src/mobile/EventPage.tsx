@@ -48,7 +48,7 @@ export function EventPage({ event: e }: { event: EventItem }) {
       <main style={{ flex: '1' }}>
         <div style={{ position: 'relative' }}>
           {img ? (
-            <img src={img} alt={`${e.name} poster`} style={{ width: '100%', height: '300px', objectFit: 'cover', display: 'block' }} />
+            <img src={img} alt={`${e.name} poster`} style={{ width: '100%', height: '300px', objectFit: 'cover', objectPosition: '50% 12%', display: 'block' }} />
           ) : (
             <div style={{ height: '300px', background: 'linear-gradient(to top,#BA024A,#540045)', display: 'grid', placeItems: 'center' }}>
               <b className="d" style={{ fontSize: '34px', color: '#fff' }}>{e.name}</b>
@@ -156,7 +156,11 @@ export function EventPage({ event: e }: { event: EventItem }) {
         <div style={{ flex: '1' }}>
           <b style={{ display: 'block', fontSize: '15px' }}>{open ? 'Registration open' : when ? `Held ${e.date ? 'on ' : ''}${when}` : e.name}</b>
         </div>
-        <Link href="/links" className="btn" style={{ flex: '1.4' }}>Get updates</Link>
+        {open && e.slug === 'techtrek-4' ? (
+          <Link href="/events/techtrek-4/register" className="btn" style={{ flex: '1.4' }}>Register</Link>
+        ) : (
+          <Link href="/links" className="btn" style={{ flex: '1.4' }}>Get updates</Link>
+        )}
       </div>
       <MobileRuntime />
     </div>

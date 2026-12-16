@@ -75,14 +75,8 @@ export function ArticleScreen() {
         </article>
         <section style={{ margin: "24px 20px 0", padding: "16px", borderRadius: "16px", background: "#121012" }}>
           <span className="l">Related</span>
-          <Link href="/competitions/micromaze" className="row" style={{ borderColor: "rgba(255,255,255,.12)" }}>
+          <Link href="/competitions/micromaze" className="row" style={{ border: "0" }}>
             <b style={{ flex: "1", fontSize: "15px" }}>MicroMaze competition page</b>
-            <svg className="ic" viewBox="0 0 24 24" aria-hidden="true" style={{ color: "#8f848b" }}>
-              <path d="M9 5l7 7-7 7" />
-            </svg>
-          </Link>
-          <Link href="/learn/esp32" className="row" style={{ border: "0" }}>
-            <b style={{ flex: "1", fontSize: "15px" }}>Guide: build your first micromouse</b>
             <svg className="ic" viewBox="0 0 24 24" aria-hidden="true" style={{ color: "#8f848b" }}>
               <path d="M9 5l7 7-7 7" />
             </svg>

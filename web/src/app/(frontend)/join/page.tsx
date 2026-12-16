@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
-import { JoinScreen } from '@/mobile/JoinScreen';
-import { Responsive } from '@/mobile/Responsive';
+import { RegisterPage } from '@/forms/RegisterPage';
+import { loadForm } from '@/lib/forms';
 
+export const dynamic = 'force-dynamic';
 export const metadata: Metadata = { title: 'Join RAS' };
 
-export default function Page() {
-  return <Responsive mobile={<JoinScreen />} />;
+export default async function Page() {
+  return <RegisterPage form={await loadForm('join')} />;
 }

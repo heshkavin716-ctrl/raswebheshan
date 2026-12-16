@@ -341,32 +341,22 @@ textarea {
   }
 }
 
-/* Phone screens (760px and narrower) replace the desktop page; see src/mobile */
-.mobile-view {
+/* The phone layout is the only layout for now. On a wide screen it sits in a centred column.
+   The desktop pages stay in the code but are never shown until a desktop design exists. */
+.desk-view {
   display: none;
 }
-.solo-view .mobile-view {
+.mobile-view {
   display: block;
 }
-@media (max-width: 760px) {
-  .desk-view {
-    display: none;
-  }
-  .mobile-view {
-    display: block;
-  }
+.mobile-view > .scr {
+  max-width: 480px;
+  margin-left: auto;
+  margin-right: auto;
 }
-@media (min-width: 761px) {
-  .solo-view .scr {
-    max-width: 520px;
-    min-height: 60vh;
-    margin: 0 auto;
-  }
-  .solo-view .scr .ab,
-  .solo-view .scr .tb {
-    display: none;
-  }
-  .solo-view .mobile-view {
-    padding: 24px 0 48px;
+@media (min-width: 481px) {
+  .mobile-view > .scr {
+    border-left: 1px solid rgba(255, 255, 255, 0.08);
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
   }
 }

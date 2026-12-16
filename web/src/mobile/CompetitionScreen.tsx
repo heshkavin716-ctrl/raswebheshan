@@ -20,7 +20,7 @@ export function CompetitionScreen() {
       <main style={{ flex: "1" }}>
         <section style={{ background: "#0a0a0a", color: "#fff", padding: "20px 20px 22px" }}>
           <span className="fx" style={{ borderRadius: "14px", "--sd": "0s" } as React.CSSProperties}>
-            <img src="/img/e/micromaze3_poster.jpg" alt="MicroMaze poster" style={{ width: "100%", height: "200px", objectFit: "cover", borderRadius: "14px", display: "block" }} />
+            <img src="/img/e/micromaze3_poster.jpg" alt="MicroMaze poster" style={{ width: "100%", height: "200px", objectFit: "cover", objectPosition: "50% 15%", borderRadius: "14px", display: "block" }} />
           </span>
           <div style={{ fontSize: "11.5px", letterSpacing: ".14em", textTransform: "uppercase", fontWeight: "700", color: "#ff8fb8", marginTop: "18px" }}>Micromouse competition</div>
           <h1 className="d" style={{ fontSize: "36px", margin: "8px 0 10px" }}>MicroMaze</h1>
@@ -149,16 +149,6 @@ export function CompetitionScreen() {
             <span className="chip">Laser Tag Station</span>
             <span className="chip">Lumora Frames</span>
           </div>
-          <Link href="/learn/esp32" className="card" style={{ display: "flex", alignItems: "center", gap: "12px", padding: "14px", marginTop: "20px", background: "#121012", border: "0" }}>
-            <span style={{ flex: "1" }}>
-              <span className="l">Get ready</span>
-              <b style={{ display: "block", fontSize: "15.5px", marginTop: "4px" }}>Build your first micromouse</b>
-              <span style={{ fontSize: "13px", color: "#bdb3b9" }}>Academy guide · 6 parts</span>
-            </span>
-            <svg className="ic" viewBox="0 0 24 24" aria-hidden="true" style={{ color: "#8f848b" }}>
-              <path d="M9 5l7 7-7 7" />
-            </svg>
-          </Link>
         </section>
         <div style={{ height: "24px" }} />
       </main>

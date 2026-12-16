@@ -38,8 +38,7 @@ export function ProjectScreen() {
             </svg>
             Play in your browser
           </a>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(2,minmax(0,1fr))", gap: "10px", marginTop: "10px" }}>
-            <a href="https://github.com/HDPHKavinda/VERTEX-26" className="btn2" style={{ minHeight: "46px", fontSize: "14.5px" }}>Code on GitHub</a>
+          <div style={{ display: "grid", gridTemplateColumns: "minmax(0,1fr)", gap: "10px", marginTop: "10px" }}>
             <Link href="/events/vertex-26/kit" className="btn2" style={{ minHeight: "46px", fontSize: "14.5px" }}>Slides and docs</Link>
           </div>
           <h2 className="d" style={{ fontSize: "21px", margin: "26px 0 10px", color: "#ffffff" }}>Parts list</h2>

@@ -323,7 +323,7 @@ export function MobileRuntime() {
     seen.forEach((x) => {
       x.classList.remove('on');
       x.classList.add('rv');
-      (x as HTMLElement).style.setProperty('--d', Math.min(i++, 4) * 0.05 + 's');
+      (x as HTMLElement).style.setProperty('--d', Math.min(i++, 3) * 0.03 + 's');
       rio.observe(x);
     });
     scr.querySelectorAll<HTMLElement>('b.d').forEach((b) => {
@@ -332,6 +332,7 @@ export function MobileRuntime() {
       if (!m || RM) return;
       const n = +m[1];
       if (n < 5) return;
+      if (!m[2] && n >= 1900 && n <= 2100) return; // a year is not a count
       b.dataset.final = text;
       const c = { el: b, final: text, to: n, suf: m[2], done: false };
       counters.push(c);
